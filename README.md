@@ -1,18 +1,17 @@
-# 🧠 Doc_AI - Multi-Format Document QA System
+# Doc_AI - Multi-Format Document QA System
 
 An intelligent document QA system that allows you to upload multiple document formats and ask questions about their content using local AI models.
 
-## ✨ Features
+## Features
 
-- 📄 **Multi-Format Support**: Upload PDF, DOCX, PPTX, XLSX, CSV, and TXT files
-- 🔍 **Semantic Search**: Uses embeddings to find relevant content
-- 💬 **Interactive Chat**: Natural conversation interface with your documents
-- 🏠 **100% Local**: Runs completely offline using Ollama (no API costs)
-- 📝 **Source References**: Shows which parts of documents were used for answers
-- 🗑️ **File Management**: Upload, delete, and manage your documents
-- 🎨 **Modern UI**: Clean, responsive Streamlit interface
+- **Multi-Format Support**: Upload PDF, DOCX, PPTX, XLSX, CSV, and TXT files
+- **Semantic Search**: Uses embeddings to find relevant content
+- **Interactive Chat**: Natural conversation interface with your documents
+- **100% Local**: Runs completely offline using Ollama (no API costs)
+- **File Management**: Upload, delete, and manage your documents
+- **Modern UI**: Clean, responsive Streamlit interface
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |-----------|------------|
@@ -23,7 +22,7 @@ An intelligent document QA system that allows you to upload multiple document fo
 | **Document Parsing** | Unstructured |
 | **Language** | Python 3.11+ |
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
