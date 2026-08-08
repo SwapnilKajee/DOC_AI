@@ -34,8 +34,8 @@ An intelligent document QA system that allows you to upload multiple document fo
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/doc_ai.git
-   cd doc_ai
+   git clone https://github.com/SwapnilKajee/DOC_AI.git
+   cd DOC_AI
 
 2. **Create and activate virtual environment**
     ```bash
