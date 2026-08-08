@@ -39,6 +39,7 @@ An intelligent document QA system that allows you to upload multiple document fo
    cd doc_ai
 
 2. **Create and activate virtual environment**
+    ```bash
     python -m venv venv
     # On Windows:
     venv\Scripts\activate
@@ -46,9 +47,11 @@ An intelligent document QA system that allows you to upload multiple document fo
     source venv/bin/activate
 
 3. **Install dependencies**
+    ```bash
     pip install -r requirements.txt
 
 4. **Pull the AI models**
+    ```bash
     # Start Ollama service (in background)
     ollama serve
     # Pull the models
@@ -56,4 +59,5 @@ An intelligent document QA system that allows you to upload multiple document fo
     ollama pull nomic-embed-text
 
 5. **Run the application**
+    ```bash
     streamlit run app.py
